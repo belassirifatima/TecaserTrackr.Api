@@ -1,0 +1,56 @@
+# =========================
+# Rider / JetBrains
+# =========================
+.idea/
+*.iml
+workspace.xml
+modules.xml
+contentModel.xml
+projectSettingsUpdater.xml
+/httpRequests/
+/dataSources/
+dataSources.local.xml
+
+# =========================
+# Build output
+# =========================
+bin/
+obj/
+out/
+
+# =========================
+# User-specific files
+# =========================
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.dotSettings.user
+*.vs/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+*.tlog
+*.lastbuildstate
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# Secret and config files
+# =========================
+appsettings.Development.json
+secrets.json
+*.key
+*.pfx
+*.cer
+.env
+.env.* 

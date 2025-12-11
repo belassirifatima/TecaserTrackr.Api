@@ -1,0 +1,77 @@
+2025-11-22 18:50:26.593 +01:00 [INF] Executed DbCommand (59ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-22 18:50:26.857 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-22 18:50:26.904 +01:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-22 18:50:26.982 +01:00 [INF] No migrations were applied. The database is already up to date.
+2025-11-22 18:50:27.057 +01:00 [INF] User profile is available. Using 'C:\Users\npp\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-22 18:50:27.948 +01:00 [INF] Executed DbCommand (14ms) [Parameters=[@__normalizedName_0='?' (Size = 5)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedName_0
+LIMIT 1
+2025-11-22 18:50:28.185 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedName_0='?' (Size = 4)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedName_0
+LIMIT 1
+2025-11-22 18:50:28.219 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 23)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-22 18:50:28.480 +01:00 [INF] Base de données initialisée avec succès
+2025-11-22 18:50:28.522 +01:00 [INF] Application TecaserTrackr démarrée
+2025-11-22 18:50:28.893 +01:00 [INF] Now listening on: http://localhost:5231
+2025-11-22 18:50:28.917 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-22 18:50:28.927 +01:00 [INF] Hosting environment: Development
+2025-11-22 18:50:28.931 +01:00 [INF] Content root path: C:\Users\npp\Desktop\project\TecaserTrackr.Api
+2025-11-22 18:50:29.697 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger - null null
+2025-11-22 18:50:30.027 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-11-22 18:50:30.221 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger - 404 0 null 532.5556ms
+2025-11-22 18:50:30.250 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5231/swagger, Response status code: 404
+2025-11-22 18:50:32.630 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/s - null null
+2025-11-22 18:50:32.654 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/s - 404 0 null 23.9962ms
+2025-11-22 18:50:32.663 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5231/s, Response status code: 404
+2025-11-22 18:50:36.710 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/ - null null
+2025-11-22 18:50:36.718 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/ - 301 0 null 7.4463ms
+2025-11-22 18:50:36.726 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/index.html - null null
+2025-11-22 18:50:37.020 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/index.html - 200 null text/html;charset=utf-8 293.844ms
+2025-11-22 18:50:37.114 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger-ui.css - null null
+2025-11-22 18:50:37.118 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/index.css - null null
+2025-11-22 18:50:37.124 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger-ui-bundle.js - null null
+2025-11-22 18:50:37.125 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger-ui-standalone-preset.js - null null
+2025-11-22 18:50:37.126 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/index.js - null null
+2025-11-22 18:50:37.190 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/index.js - 200 null application/javascript;charset=utf-8 63.7436ms
+2025-11-22 18:50:37.221 +01:00 [INF] Sending file. Request path: '/index.css'. Physical path: 'N/A'
+2025-11-22 18:50:37.224 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/index.css - 200 202 text/css 106.254ms
+2025-11-22 18:50:37.238 +01:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-11-22 18:50:37.238 +01:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-11-22 18:50:37.250 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger-ui.css - 200 152034 text/css 136.1668ms
+2025-11-22 18:50:37.250 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger-ui-standalone-preset.js - 200 230293 text/javascript 125.9231ms
+2025-11-22 18:50:37.277 +01:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-11-22 18:50:37.282 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger-ui-bundle.js - 200 1452753 text/javascript 157.1557ms
+2025-11-22 18:50:37.833 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger/v1/swagger.json - null null
+2025-11-22 18:50:37.870 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/popup.css - null null
+2025-11-22 18:50:37.871 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/images/settings-64-brown.png - null null
+2025-11-22 18:50:37.871 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/images/square.png - null null
+2025-11-22 18:50:37.873 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/images/corner.png - null null
+2025-11-22 18:50:37.873 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/images/edge.png - null null
+2025-11-22 18:50:37.883 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/images/settings-64-brown.png - 404 0 null 12.1442ms
+2025-11-22 18:50:37.883 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/popup.css - 404 0 null 13.6824ms
+2025-11-22 18:50:37.884 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/images/square.png - 404 0 null 13.1002ms
+2025-11-22 18:50:37.892 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/images/corner.png - 404 0 null 18.9779ms
+2025-11-22 18:50:37.895 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/images/edge.png - 404 0 null 22.1809ms
+2025-11-22 18:50:37.900 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5231/images/settings-64-brown.png, Response status code: 404
+2025-11-22 18:50:37.923 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5231/popup.css, Response status code: 404
+2025-11-22 18:50:37.929 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5231/images/square.png, Response status code: 404
+2025-11-22 18:50:37.932 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5231/images/corner.png, Response status code: 404
+2025-11-22 18:50:37.938 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5231/images/edge.png, Response status code: 404
+2025-11-22 18:50:37.958 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/favicon-32x32.png - null null
+2025-11-22 18:50:37.962 +01:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-11-22 18:50:37.965 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/favicon-32x32.png - 200 628 image/png 6.392ms
+2025-11-22 18:50:38.598 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 764.4649ms
+2025-11-22 18:50:44.798 +01:00 [INF] Application is shutting down...

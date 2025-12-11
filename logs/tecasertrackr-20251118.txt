@@ -1,0 +1,558 @@
+2025-11-18 11:20:13.123 +01:00 [INF] Executed DbCommand (48ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-18 11:20:13.309 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-18 11:20:13.349 +01:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-18 11:20:13.425 +01:00 [INF] No migrations were applied. The database is already up to date.
+2025-11-18 11:20:13.493 +01:00 [INF] User profile is available. Using 'C:\Users\npp\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-18 11:20:14.510 +01:00 [INF] Executed DbCommand (22ms) [Parameters=[@__normalizedName_0='?' (Size = 5)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedName_0
+LIMIT 1
+2025-11-18 11:20:14.857 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedName_0='?' (Size = 4)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedName_0
+LIMIT 1
+2025-11-18 11:20:14.917 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 23)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-18 11:20:15.209 +01:00 [INF] Base de données initialisée avec succès
+2025-11-18 11:20:15.256 +01:00 [INF] Application TecaserTrackr démarrée
+2025-11-18 11:20:15.582 +01:00 [INF] Now listening on: http://localhost:5231
+2025-11-18 11:20:15.599 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-18 11:20:15.604 +01:00 [INF] Hosting environment: Development
+2025-11-18 11:20:15.607 +01:00 [INF] Content root path: C:\Users\npp\Desktop\project\TecaserTrackr.Api
+2025-11-18 11:20:15.868 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger - null null
+2025-11-18 11:20:16.142 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-11-18 11:20:16.270 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger - 404 0 null 410.2242ms
+2025-11-18 11:20:16.289 +01:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5231/swagger, Response status code: 404
+2025-11-18 11:20:17.738 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/ - null null
+2025-11-18 11:20:17.763 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/ - 301 0 null 25.4236ms
+2025-11-18 11:20:17.784 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/index.html - null null
+2025-11-18 11:20:18.209 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/index.html - 200 null text/html;charset=utf-8 425.5996ms
+2025-11-18 11:20:18.304 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger-ui.css - null null
+2025-11-18 11:20:18.305 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/index.css - null null
+2025-11-18 11:20:18.307 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger-ui-bundle.js - null null
+2025-11-18 11:20:18.310 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger-ui-standalone-preset.js - null null
+2025-11-18 11:20:18.310 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/index.js - null null
+2025-11-18 11:20:18.380 +01:00 [INF] Sending file. Request path: '/index.css'. Physical path: 'N/A'
+2025-11-18 11:20:18.382 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/index.js - 200 null application/javascript;charset=utf-8 71.9738ms
+2025-11-18 11:20:18.392 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/index.css - 200 202 text/css 87.2296ms
+2025-11-18 11:20:18.408 +01:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-11-18 11:20:18.408 +01:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-11-18 11:20:18.429 +01:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-11-18 11:20:18.443 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger-ui-bundle.js - 200 1452753 text/javascript 135.4213ms
+2025-11-18 11:20:18.443 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger-ui.css - 200 152034 text/css 139.2161ms
+2025-11-18 11:20:18.443 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger-ui-standalone-preset.js - 200 230293 text/javascript 133.1071ms
+2025-11-18 11:20:18.831 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger/v1/swagger.json - null null
+2025-11-18 11:20:19.528 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 697.1107ms
+2025-11-18 11:20:35.153 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Personnes?page=1&size=50 - null null
+2025-11-18 11:20:35.190 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.GetAll (TecaserTrackr.Api)'
+2025-11-18 11:20:35.269 +01:00 [INF] Route matched with {action = "GetAll", controller = "Personnes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.String, System.String, Int32, Int32) on controller TecaserTrackr.Api.Controllers.PersonnesController (TecaserTrackr.Api).
+2025-11-18 11:20:35.351 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.PersonnesController.GetAll (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:20:35.595 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM "AspNetUsers" AS "a"
+2025-11-18 11:20:35.670 +01:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."Nom", "a"."Prenom", "a"."Email", "a"."Fonction", "a"."TauxHorairePersonne"
+FROM "AspNetUsers" AS "a"
+ORDER BY "a"."Nom"
+LIMIT @__p_1 OFFSET @__p_0
+2025-11-18 11:20:35.693 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.PersonnesController.GetAll (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 324.1701ms.
+2025-11-18 11:20:35.709 +01:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType7`4[[System.Collections.Generic.List`1[[TecaserTrackr.Api.Controllers.PersonneDto, TecaserTrackr.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-11-18 11:20:35.907 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.PersonnesController.GetAll (TecaserTrackr.Api) in 618.689ms
+2025-11-18 11:20:35.912 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.GetAll (TecaserTrackr.Api)'
+2025-11-18 11:20:35.919 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Personnes?page=1&size=50 - 200 null application/json; charset=utf-8 765.7708ms
+2025-11-18 11:20:53.817 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5231/api/Personnes - application/json 136
+2025-11-18 11:20:53.841 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:20:53.848 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:20:53.855 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api)'
+2025-11-18 11:20:53.869 +01:00 [INF] Route matched with {action = "Create", controller = "Personnes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(TecaserTrackr.Api.Controllers.CreatePersonneDto) on controller TecaserTrackr.Api.Controllers.PersonnesController (TecaserTrackr.Api).
+2025-11-18 11:20:53.960 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:20:54.486 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedUserName_0='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-11-18 11:20:54.529 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.BadRequestObjectResult in 565.1865ms.
+2025-11-18 11:20:54.534 +01:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[Microsoft.AspNetCore.Identity.IdentityError, Microsoft.Extensions.Identity.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60],[TecaserTrackr.Api.Models.ErrorResponse, TecaserTrackr.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-18 11:20:54.549 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api) in 673.8707ms
+2025-11-18 11:20:54.551 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api)'
+2025-11-18 11:20:54.553 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5231/api/Personnes - 400 null application/json; charset=utf-8 736.4092ms
+2025-11-18 11:21:05.633 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5231/api/Personnes - application/json 137
+2025-11-18 11:21:05.637 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:21:05.640 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:21:05.654 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api)'
+2025-11-18 11:21:05.657 +01:00 [INF] Route matched with {action = "Create", controller = "Personnes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(TecaserTrackr.Api.Controllers.CreatePersonneDto) on controller TecaserTrackr.Api.Controllers.PersonnesController (TecaserTrackr.Api).
+2025-11-18 11:21:05.675 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:21:05.889 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedUserName_0='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-11-18 11:21:05.895 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.BadRequestObjectResult in 217.8362ms.
+2025-11-18 11:21:05.898 +01:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[Microsoft.AspNetCore.Identity.IdentityError, Microsoft.Extensions.Identity.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60],[TecaserTrackr.Api.Models.ErrorResponse, TecaserTrackr.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-18 11:21:05.902 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api) in 235.4316ms
+2025-11-18 11:21:05.905 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api)'
+2025-11-18 11:21:05.907 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5231/api/Personnes - 400 null application/json; charset=utf-8 274.0785ms
+2025-11-18 11:21:20.785 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5231/api/Personnes - application/json 140
+2025-11-18 11:21:20.791 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:21:20.793 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:21:20.794 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api)'
+2025-11-18 11:21:20.797 +01:00 [INF] Route matched with {action = "Create", controller = "Personnes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(TecaserTrackr.Api.Controllers.CreatePersonneDto) on controller TecaserTrackr.Api.Controllers.PersonnesController (TecaserTrackr.Api).
+2025-11-18 11:21:20.801 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:21:20.989 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedUserName_0='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-11-18 11:21:20.995 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.BadRequestObjectResult in 190.8077ms.
+2025-11-18 11:21:20.999 +01:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[Microsoft.AspNetCore.Identity.IdentityError, Microsoft.Extensions.Identity.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60],[TecaserTrackr.Api.Models.ErrorResponse, TecaserTrackr.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-18 11:21:21.003 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api) in 202.3966ms
+2025-11-18 11:21:21.005 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api)'
+2025-11-18 11:21:21.008 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5231/api/Personnes - 400 null application/json; charset=utf-8 222.8284ms
+2025-11-18 11:21:39.894 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5231/api/Personnes - application/json 141
+2025-11-18 11:21:39.902 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:21:39.904 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:21:39.907 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api)'
+2025-11-18 11:21:39.909 +01:00 [INF] Route matched with {action = "Create", controller = "Personnes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(TecaserTrackr.Api.Controllers.CreatePersonneDto) on controller TecaserTrackr.Api.Controllers.PersonnesController (TecaserTrackr.Api).
+2025-11-18 11:21:39.917 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:21:40.136 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedUserName_0='?' (Size = 7)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-11-18 11:21:40.572 +01:00 [INF] Executed DbCommand (6ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (Size = 36), @p3='?' (DbType = DateTime), @p4='?' (Size = 7), @p5='?' (DbType = Boolean), @p6='?' (Size = 6), @p7='?' (DbType = DateTime), @p8='?' (DbType = Boolean), @p9='?' (DbType = DateTimeOffset), @p10='?' (Size = 7), @p11='?' (Size = 7), @p12='?' (Size = 7), @p13='?' (Size = 84), @p14='?', @p15='?' (DbType = Boolean), @p16='?' (Size = 7), @p17='?' (Size = 32), @p18='?' (DbType = Decimal), @p19='?' (DbType = Boolean), @p20='?' (Size = 7)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUsers" ("Id", "AccessFailedCount", "ConcurrencyStamp", "DateCreation", "Email", "EmailConfirmed", "Fonction", "LastPasswordResetRequest", "LockoutEnabled", "LockoutEnd", "Nom", "NormalizedEmail", "NormalizedUserName", "PasswordHash", "PhoneNumber", "PhoneNumberConfirmed", "Prenom", "SecurityStamp", "TauxHorairePersonne", "TwoFactorEnabled", "UserName")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19, @p20)
+RETURNING "IsActive", "MustChangePassword";
+2025-11-18 11:21:40.683 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedRoleName_0
+LIMIT 2
+2025-11-18 11:21:40.695 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedRoleName_0
+LIMIT 2
+2025-11-18 11:21:40.705 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 785.5417ms.
+2025-11-18 11:21:40.712 +01:00 [INF] Executing ObjectResult, writing value of type 'TecaserTrackr.Api.Models.ErrorResponse[]'.
+2025-11-18 11:21:40.717 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api) in 802.2896ms
+2025-11-18 11:21:40.720 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api)'
+2025-11-18 11:21:40.722 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5231/api/Personnes - 500 null application/json; charset=utf-8 827.9747ms
+2025-11-18 11:22:03.949 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5231/api/Personnes - application/json 149
+2025-11-18 11:22:03.954 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:22:03.973 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:22:03.981 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api)'
+2025-11-18 11:22:03.983 +01:00 [INF] Route matched with {action = "Create", controller = "Personnes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(TecaserTrackr.Api.Controllers.CreatePersonneDto) on controller TecaserTrackr.Api.Controllers.PersonnesController (TecaserTrackr.Api).
+2025-11-18 11:22:03.989 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:22:04.185 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedUserName_0='?' (Size = 15)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-11-18 11:22:04.200 +01:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (Size = 36), @p3='?' (DbType = DateTime), @p4='?' (Size = 15), @p5='?' (DbType = Boolean), @p6='?' (Size = 6), @p7='?' (DbType = DateTime), @p8='?' (DbType = Boolean), @p9='?' (DbType = DateTimeOffset), @p10='?' (Size = 7), @p11='?' (Size = 15), @p12='?' (Size = 15), @p13='?' (Size = 84), @p14='?', @p15='?' (DbType = Boolean), @p16='?' (Size = 7), @p17='?' (Size = 32), @p18='?' (DbType = Decimal), @p19='?' (DbType = Boolean), @p20='?' (Size = 15)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUsers" ("Id", "AccessFailedCount", "ConcurrencyStamp", "DateCreation", "Email", "EmailConfirmed", "Fonction", "LastPasswordResetRequest", "LockoutEnabled", "LockoutEnd", "Nom", "NormalizedEmail", "NormalizedUserName", "PasswordHash", "PhoneNumber", "PhoneNumberConfirmed", "Prenom", "SecurityStamp", "TauxHorairePersonne", "TwoFactorEnabled", "UserName")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19, @p20)
+RETURNING "IsActive", "MustChangePassword";
+2025-11-18 11:22:04.209 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedRoleName_0
+LIMIT 2
+2025-11-18 11:22:04.216 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedRoleName_0
+LIMIT 2
+2025-11-18 11:22:04.225 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 231.8039ms.
+2025-11-18 11:22:04.229 +01:00 [INF] Executing ObjectResult, writing value of type 'TecaserTrackr.Api.Models.ErrorResponse[]'.
+2025-11-18 11:22:04.232 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api) in 245.6207ms
+2025-11-18 11:22:04.236 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api)'
+2025-11-18 11:22:04.240 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5231/api/Personnes - 500 null application/json; charset=utf-8 290.9124ms
+2025-11-18 11:22:14.198 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5231/api/Personnes - application/json 147
+2025-11-18 11:22:14.202 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:22:14.204 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:22:14.219 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api)'
+2025-11-18 11:22:14.221 +01:00 [INF] Route matched with {action = "Create", controller = "Personnes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(TecaserTrackr.Api.Controllers.CreatePersonneDto) on controller TecaserTrackr.Api.Controllers.PersonnesController (TecaserTrackr.Api).
+2025-11-18 11:22:14.234 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:22:14.415 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedUserName_0='?' (Size = 15)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-11-18 11:22:14.432 +01:00 [INF] Executed DbCommand (6ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (Size = 36), @p3='?' (DbType = DateTime), @p4='?' (Size = 15), @p5='?' (DbType = Boolean), @p6='?' (Size = 6), @p7='?' (DbType = DateTime), @p8='?' (DbType = Boolean), @p9='?' (DbType = DateTimeOffset), @p10='?' (Size = 7), @p11='?' (Size = 15), @p12='?' (Size = 15), @p13='?' (Size = 84), @p14='?', @p15='?' (DbType = Boolean), @p16='?' (Size = 7), @p17='?' (Size = 32), @p18='?' (DbType = Decimal), @p19='?' (DbType = Boolean), @p20='?' (Size = 15)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUsers" ("Id", "AccessFailedCount", "ConcurrencyStamp", "DateCreation", "Email", "EmailConfirmed", "Fonction", "LastPasswordResetRequest", "LockoutEnabled", "LockoutEnd", "Nom", "NormalizedEmail", "NormalizedUserName", "PasswordHash", "PhoneNumber", "PhoneNumberConfirmed", "Prenom", "SecurityStamp", "TauxHorairePersonne", "TwoFactorEnabled", "UserName")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19, @p20)
+RETURNING "IsActive", "MustChangePassword";
+2025-11-18 11:22:14.443 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 4)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedRoleName_0
+LIMIT 2
+2025-11-18 11:22:14.607 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__get_Item_0='?' (DbType = Guid), @__get_Item_1='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."UserId", "a"."RoleId"
+FROM "AspNetUserRoles" AS "a"
+WHERE "a"."UserId" = @__get_Item_0 AND "a"."RoleId" = @__get_Item_1
+LIMIT 1
+2025-11-18 11:22:14.618 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 4)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."ConcurrencyStamp", "a"."Name", "a"."NormalizedName"
+FROM "AspNetRoles" AS "a"
+WHERE "a"."NormalizedName" = @__normalizedRoleName_0
+LIMIT 2
+2025-11-18 11:22:14.733 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedUserName_0='?' (Size = 15)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-11-18 11:22:14.816 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUserRoles" ("RoleId", "UserId")
+VALUES (@p0, @p1);
+2025-11-18 11:22:14.831 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@p22='?' (DbType = Guid), @p0='?' (DbType = Int32), @p1='?' (Size = 36), @p23='?' (Size = 36), @p2='?' (DbType = DateTime), @p3='?' (Size = 15), @p4='?' (DbType = Boolean), @p5='?' (Size = 6), @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTime), @p8='?' (DbType = Boolean), @p9='?' (DbType = DateTimeOffset), @p10='?' (DbType = Boolean), @p11='?' (Size = 7), @p12='?' (Size = 15), @p13='?' (Size = 15), @p14='?' (Size = 84), @p15='?', @p16='?' (DbType = Boolean), @p17='?' (Size = 7), @p18='?' (Size = 32), @p19='?' (DbType = Decimal), @p20='?' (DbType = Boolean), @p21='?' (Size = 15)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "AspNetUsers" SET "AccessFailedCount" = @p0, "ConcurrencyStamp" = @p1, "DateCreation" = @p2, "Email" = @p3, "EmailConfirmed" = @p4, "Fonction" = @p5, "IsActive" = @p6, "LastPasswordResetRequest" = @p7, "LockoutEnabled" = @p8, "LockoutEnd" = @p9, "MustChangePassword" = @p10, "Nom" = @p11, "NormalizedEmail" = @p12, "NormalizedUserName" = @p13, "PasswordHash" = @p14, "PhoneNumber" = @p15, "PhoneNumberConfirmed" = @p16, "Prenom" = @p17, "SecurityStamp" = @p18, "TauxHorairePersonne" = @p19, "TwoFactorEnabled" = @p20, "UserName" = @p21
+WHERE "Id" = @p22 AND "ConcurrencyStamp" = @p23
+RETURNING 1;
+2025-11-18 11:22:16.318 +01:00 [ERR] Échec de l'envoi de l'email de bienvenue à fatma@gmail.com.
+2025-11-18 11:22:16.323 +01:00 [WRN] Échec de l'envoi de l'email d'invitation à fatma@gmail.com.
+TecaserTrackr.Api.Services.Exceptions.EmailSendException: Échec de l'envoi de l'email de bienvenue.
+   at TecaserTrackr.Api.Services.EmailService.SendWelcomeEmail(String toEmail, String userName, String tempPassword) in C:\Users\npp\Desktop\project\TecaserTrackr.Api\Services\EmailService.cs:line 59
+   at TecaserTrackr.Api.Controllers.PersonnesController.Create(CreatePersonneDto dto) in C:\Users\npp\Desktop\project\TecaserTrackr.Api\Controllers\PersonnesController.cs:line 110
+2025-11-18 11:22:16.379 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2142.5686ms.
+2025-11-18 11:22:16.389 +01:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType8`2[[TecaserTrackr.Api.Controllers.PersonneDto, TecaserTrackr.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-11-18 11:22:16.405 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api) in 2173.061ms
+2025-11-18 11:22:16.410 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Create (TecaserTrackr.Api)'
+2025-11-18 11:22:16.418 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5231/api/Personnes - 200 null application/json; charset=utf-8 2220.5367ms
+2025-11-18 11:22:41.826 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Personnes/85139810-f134-448f-a42b-99f449f85c11 - null null
+2025-11-18 11:22:41.830 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.GetById (TecaserTrackr.Api)'
+2025-11-18 11:22:41.843 +01:00 [INF] Route matched with {action = "GetById", controller = "Personnes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller TecaserTrackr.Api.Controllers.PersonnesController (TecaserTrackr.Api).
+2025-11-18 11:22:41.848 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.PersonnesController.GetById (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:22:41.867 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."Nom", "a"."Prenom", "a"."Email", "a"."Fonction", "a"."TauxHorairePersonne"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."Id" = @__id_0
+LIMIT 1
+2025-11-18 11:22:41.871 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.PersonnesController.GetById (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 21.0038ms.
+2025-11-18 11:22:41.875 +01:00 [INF] Executing OkObjectResult, writing value of type 'TecaserTrackr.Api.Controllers.PersonneDto'.
+2025-11-18 11:22:41.878 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.PersonnesController.GetById (TecaserTrackr.Api) in 30.4247ms
+2025-11-18 11:22:41.880 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.GetById (TecaserTrackr.Api)'
+2025-11-18 11:22:41.883 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Personnes/85139810-f134-448f-a42b-99f449f85c11 - 200 null application/json; charset=utf-8 56.4501ms
+2025-11-18 11:23:34.932 +01:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5231/api/Personnes/85139810-f134-448f-a42b-99f449f85c11 - application/json 140
+2025-11-18 11:23:34.936 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:23:34.937 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:23:34.959 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Update (TecaserTrackr.Api)'
+2025-11-18 11:23:34.976 +01:00 [INF] Route matched with {action = "Update", controller = "Personnes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, TecaserTrackr.Api.Controllers.UpdatePersonneDto) on controller TecaserTrackr.Api.Controllers.PersonnesController (TecaserTrackr.Api).
+2025-11-18 11:23:34.999 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.PersonnesController.Update (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:23:35.021 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."Id" = @__get_Item_0
+LIMIT 1
+2025-11-18 11:23:35.027 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-18 11:23:35.033 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.PersonnesController.Update (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.BadRequestObjectResult in 31.7668ms.
+2025-11-18 11:23:35.036 +01:00 [INF] Executing BadRequestObjectResult, writing value of type 'TecaserTrackr.Api.Models.ErrorResponse[]'.
+2025-11-18 11:23:35.041 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.PersonnesController.Update (TecaserTrackr.Api) in 60.0177ms
+2025-11-18 11:23:35.044 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Update (TecaserTrackr.Api)'
+2025-11-18 11:23:35.045 +01:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5231/api/Personnes/85139810-f134-448f-a42b-99f449f85c11 - 400 null application/json; charset=utf-8 113.7707ms
+2025-11-18 11:24:03.723 +01:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5231/api/Personnes/85139810-f134-448f-a42b-99f449f85c11 - application/json 153
+2025-11-18 11:24:03.729 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:24:03.731 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:24:03.734 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Update (TecaserTrackr.Api)'
+2025-11-18 11:24:03.737 +01:00 [INF] Route matched with {action = "Update", controller = "Personnes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, TecaserTrackr.Api.Controllers.UpdatePersonneDto) on controller TecaserTrackr.Api.Controllers.PersonnesController (TecaserTrackr.Api).
+2025-11-18 11:24:03.744 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.PersonnesController.Update (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:24:03.752 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."Id" = @__get_Item_0
+LIMIT 1
+2025-11-18 11:24:03.759 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 19)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-18 11:24:03.766 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedUserName_0='?' (Size = 19)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-11-18 11:24:03.778 +01:00 [INF] Executed DbCommand (4ms) [Parameters=[@p22='?' (DbType = Guid), @p0='?' (DbType = Int32), @p1='?' (Size = 36), @p23='?' (Size = 36), @p2='?' (DbType = DateTime), @p3='?' (Size = 19), @p4='?' (DbType = Boolean), @p5='?' (Size = 6), @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTime), @p8='?' (DbType = Boolean), @p9='?' (DbType = DateTimeOffset), @p10='?' (DbType = Boolean), @p11='?' (Size = 8), @p12='?' (Size = 19), @p13='?' (Size = 19), @p14='?' (Size = 84), @p15='?', @p16='?' (DbType = Boolean), @p17='?' (Size = 9), @p18='?' (Size = 32), @p19='?' (DbType = Decimal), @p20='?' (DbType = Boolean), @p21='?' (Size = 19)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "AspNetUsers" SET "AccessFailedCount" = @p0, "ConcurrencyStamp" = @p1, "DateCreation" = @p2, "Email" = @p3, "EmailConfirmed" = @p4, "Fonction" = @p5, "IsActive" = @p6, "LastPasswordResetRequest" = @p7, "LockoutEnabled" = @p8, "LockoutEnd" = @p9, "MustChangePassword" = @p10, "Nom" = @p11, "NormalizedEmail" = @p12, "NormalizedUserName" = @p13, "PasswordHash" = @p14, "PhoneNumber" = @p15, "PhoneNumberConfirmed" = @p16, "Prenom" = @p17, "SecurityStamp" = @p18, "TauxHorairePersonne" = @p19, "TwoFactorEnabled" = @p20, "UserName" = @p21
+WHERE "Id" = @p22 AND "ConcurrencyStamp" = @p23
+RETURNING 1;
+2025-11-18 11:24:03.791 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.PersonnesController.Update (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 43.7694ms.
+2025-11-18 11:24:03.794 +01:00 [INF] Executing OkObjectResult, writing value of type 'TecaserTrackr.Api.Controllers.PersonneDto'.
+2025-11-18 11:24:03.796 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.PersonnesController.Update (TecaserTrackr.Api) in 53.7115ms
+2025-11-18 11:24:03.799 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Update (TecaserTrackr.Api)'
+2025-11-18 11:24:03.802 +01:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5231/api/Personnes/85139810-f134-448f-a42b-99f449f85c11 - 200 null application/json; charset=utf-8 78.3656ms
+2025-11-18 11:24:14.550 +01:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5231/api/Personnes/85139810-f134-448f-a42b-99f449f85c11 - null null
+2025-11-18 11:24:14.555 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:24:14.556 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:24:14.573 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Delete (TecaserTrackr.Api)'
+2025-11-18 11:24:14.584 +01:00 [INF] Route matched with {action = "Delete", controller = "Personnes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid) on controller TecaserTrackr.Api.Controllers.PersonnesController (TecaserTrackr.Api).
+2025-11-18 11:24:14.589 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.PersonnesController.Delete (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:24:14.603 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."Id" = @__get_Item_0
+LIMIT 1
+2025-11-18 11:24:14.656 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Pointages" AS "p"
+    WHERE "p"."PersonneId" = @__id_0)
+2025-11-18 11:24:14.668 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Affectations" AS "a"
+    WHERE "a"."PersonneId" = @__id_0)
+2025-11-18 11:24:14.708 +01:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 36)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "AspNetUsers"
+WHERE "Id" = @p0 AND "ConcurrencyStamp" = @p1
+RETURNING 1;
+2025-11-18 11:24:14.728 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.PersonnesController.Delete (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.NoContentResult in 136.3493ms.
+2025-11-18 11:24:14.745 +01:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-11-18 11:24:14.747 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.PersonnesController.Delete (TecaserTrackr.Api) in 159.2783ms
+2025-11-18 11:24:14.752 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.Delete (TecaserTrackr.Api)'
+2025-11-18 11:24:14.754 +01:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5231/api/Personnes/85139810-f134-448f-a42b-99f449f85c11 - 204 null null 203.9953ms
+2025-11-18 11:24:26.613 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Personnes?page=1&size=50 - null null
+2025-11-18 11:24:26.621 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.GetAll (TecaserTrackr.Api)'
+2025-11-18 11:24:26.625 +01:00 [INF] Route matched with {action = "GetAll", controller = "Personnes"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.String, System.String, Int32, Int32) on controller TecaserTrackr.Api.Controllers.PersonnesController (TecaserTrackr.Api).
+2025-11-18 11:24:26.630 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.PersonnesController.GetAll (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:24:26.635 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM "AspNetUsers" AS "a"
+2025-11-18 11:24:26.647 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."Nom", "a"."Prenom", "a"."Email", "a"."Fonction", "a"."TauxHorairePersonne"
+FROM "AspNetUsers" AS "a"
+ORDER BY "a"."Nom"
+LIMIT @__p_1 OFFSET @__p_0
+2025-11-18 11:24:26.653 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.PersonnesController.GetAll (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 19.51ms.
+2025-11-18 11:24:26.656 +01:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType7`4[[System.Collections.Generic.List`1[[TecaserTrackr.Api.Controllers.PersonneDto, TecaserTrackr.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-11-18 11:24:26.661 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.PersonnesController.GetAll (TecaserTrackr.Api) in 32.6433ms
+2025-11-18 11:24:26.663 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.PersonnesController.GetAll (TecaserTrackr.Api)'
+2025-11-18 11:24:26.666 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Personnes?page=1&size=50 - 200 null application/json; charset=utf-8 52.8253ms
+2025-11-18 11:25:02.688 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Projets?page=1&size=10 - null null
+2025-11-18 11:25:02.710 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.ProjetsController.GetAll (TecaserTrackr.Api)'
+2025-11-18 11:25:02.726 +01:00 [INF] Route matched with {action = "GetAll", controller = "Projets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.String, System.String, System.Nullable`1[System.DateOnly], Int32, Int32) on controller TecaserTrackr.Api.Controllers.ProjetsController (TecaserTrackr.Api).
+2025-11-18 11:25:02.832 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.ProjetsController.GetAll (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:25:02.849 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM "Projets" AS "p"
+2025-11-18 11:25:02.865 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."CodeProjet", "p"."Nom", "p"."Description", "p"."HeuresPrevues", "p"."Status", "p"."DateDebut", "p"."DateFin", "p"."TauxHoraireProjet"
+FROM "Projets" AS "p"
+ORDER BY "p"."Nom"
+LIMIT @__p_1 OFFSET @__p_0
+2025-11-18 11:25:02.878 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.ProjetsController.GetAll (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 43.3473ms.
+2025-11-18 11:25:02.882 +01:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType11`2[[System.Collections.Generic.List`1[[TecaserTrackr.Api.Controllers.ProjetDto, TecaserTrackr.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-11-18 11:25:02.931 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.ProjetsController.GetAll (TecaserTrackr.Api) in 200.2288ms
+2025-11-18 11:25:02.933 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.ProjetsController.GetAll (TecaserTrackr.Api)'
+2025-11-18 11:25:02.935 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Projets?page=1&size=10 - 200 null application/json; charset=utf-8 247.6408ms
+2025-11-18 11:25:35.906 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5231/api/Projets - application/json 231
+2025-11-18 11:25:35.909 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:25:35.911 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:25:35.915 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.ProjetsController.Create (TecaserTrackr.Api)'
+2025-11-18 11:25:35.929 +01:00 [INF] Route matched with {action = "Create", controller = "Projets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(TecaserTrackr.Api.Controllers.CreateProjetDto) on controller TecaserTrackr.Api.Controllers.ProjetsController (TecaserTrackr.Api).
+2025-11-18 11:25:35.974 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.ProjetsController.Create (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:25:36.036 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__code_0='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Projets" AS "p"
+    WHERE "p"."CodeProjet" = @__code_0)
+2025-11-18 11:25:36.117 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.ProjetsController.Create (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.BadRequestObjectResult in 140.6683ms.
+2025-11-18 11:25:36.121 +01:00 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType12`1[[System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String[], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-11-18 11:25:36.133 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.ProjetsController.Create (TecaserTrackr.Api) in 199.5104ms
+2025-11-18 11:25:36.138 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.ProjetsController.Create (TecaserTrackr.Api)'
+2025-11-18 11:25:36.141 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5231/api/Projets - 400 null application/json; charset=utf-8 235.1454ms
+2025-11-18 11:25:45.883 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5231/api/Projets - application/json 234
+2025-11-18 11:25:45.886 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:25:45.889 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:25:45.894 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.ProjetsController.Create (TecaserTrackr.Api)'
+2025-11-18 11:25:45.896 +01:00 [INF] Route matched with {action = "Create", controller = "Projets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(TecaserTrackr.Api.Controllers.CreateProjetDto) on controller TecaserTrackr.Api.Controllers.ProjetsController (TecaserTrackr.Api).
+2025-11-18 11:25:45.905 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.ProjetsController.Create (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:25:45.910 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__code_0='?' (Size = 9)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Projets" AS "p"
+    WHERE "p"."CodeProjet" = @__code_0)
+2025-11-18 11:25:46.209 +01:00 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 9), @p2='?' (DbType = DateTime), @p3='?' (DbType = Date), @p4='?' (DbType = Date), @p5='?' (Size = 6), @p6='?' (DbType = Decimal), @p7='?' (Size = 6), @p8='?' (DbType = Int32), @p9='?' (DbType = Decimal)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Projets" ("Id", "CodeProjet", "DateCreation", "DateDebut", "DateFin", "Description", "HeuresPrevues", "Nom", "Status", "TauxHoraireProjet")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+2025-11-18 11:25:46.215 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?', @p3='?' (Size = 6), @p4='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Taches" ("Id", "DateCreation", "Description", "Nom", "ProjetId")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2025-11-18 11:25:46.234 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.ProjetsController.Create (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.CreatedAtActionResult in 326.6274ms.
+2025-11-18 11:25:46.238 +01:00 [INF] Executing CreatedAtActionResult, writing value of type 'TecaserTrackr.Api.Controllers.ProjetDto'.
+2025-11-18 11:25:46.296 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.ProjetsController.Create (TecaserTrackr.Api) in 395.9192ms
+2025-11-18 11:25:46.299 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.ProjetsController.Create (TecaserTrackr.Api)'
+2025-11-18 11:25:46.301 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5231/api/Projets - 201 null application/json; charset=utf-8 417.7495ms
+2025-11-18 11:26:02.390 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Projets/26894368-ba4f-47cd-97bf-09cdfe971739 - null null
+2025-11-18 11:26:02.395 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.ProjetsController.GetById (TecaserTrackr.Api)'
+2025-11-18 11:26:02.420 +01:00 [INF] Route matched with {action = "GetById", controller = "Projets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller TecaserTrackr.Api.Controllers.ProjetsController (TecaserTrackr.Api).
+2025-11-18 11:26:02.425 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.ProjetsController.GetById (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:26:02.442 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."CodeProjet", "p"."Nom", "p"."Description", "p"."HeuresPrevues", "p"."Status", "p"."DateDebut", "p"."DateFin", "p"."TauxHoraireProjet"
+FROM "Projets" AS "p"
+WHERE "p"."Id" = @__id_0
+LIMIT 1
+2025-11-18 11:26:02.448 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.ProjetsController.GetById (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 19.1886ms.
+2025-11-18 11:26:02.452 +01:00 [INF] Executing OkObjectResult, writing value of type 'TecaserTrackr.Api.Controllers.ProjetDto'.
+2025-11-18 11:26:02.454 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.ProjetsController.GetById (TecaserTrackr.Api) in 30.7955ms
+2025-11-18 11:26:02.459 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.ProjetsController.GetById (TecaserTrackr.Api)'
+2025-11-18 11:26:02.461 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Projets/26894368-ba4f-47cd-97bf-09cdfe971739 - 200 null application/json; charset=utf-8 70.5313ms
+2025-11-18 11:26:16.209 +01:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5231/api/Projets/26894368-ba4f-47cd-97bf-09cdfe971739 - application/json 193
+2025-11-18 11:26:16.213 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:26:16.214 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:26:16.216 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.ProjetsController.Update (TecaserTrackr.Api)'
+2025-11-18 11:26:16.229 +01:00 [INF] Route matched with {action = "Update", controller = "Projets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, TecaserTrackr.Api.Controllers.UpdateProjetDto) on controller TecaserTrackr.Api.Controllers.ProjetsController (TecaserTrackr.Api).
+2025-11-18 11:26:16.256 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.ProjetsController.Update (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:26:16.273 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."CodeProjet", "p"."DateCreation", "p"."DateDebut", "p"."DateFin", "p"."Description", "p"."HeuresPrevues", "p"."Nom", "p"."Status", "p"."TauxHoraireProjet"
+FROM "Projets" AS "p"
+WHERE "p"."Id" = @__id_0
+LIMIT 1
+2025-11-18 11:26:16.282 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__dto_CodeProjet_0='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Projets" AS "p"
+    WHERE "p"."CodeProjet" = @__dto_CodeProjet_0)
+2025-11-18 11:26:16.288 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.ProjetsController.Update (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.BadRequestObjectResult in 29.4039ms.
+2025-11-18 11:26:16.291 +01:00 [INF] Executing BadRequestObjectResult, writing value of type 'TecaserTrackr.Api.Models.ErrorResponse[]'.
+2025-11-18 11:26:16.295 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.ProjetsController.Update (TecaserTrackr.Api) in 61.9351ms
+2025-11-18 11:26:16.297 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.ProjetsController.Update (TecaserTrackr.Api)'
+2025-11-18 11:26:16.299 +01:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5231/api/Projets/26894368-ba4f-47cd-97bf-09cdfe971739 - 400 null application/json; charset=utf-8 89.3548ms
+2025-11-18 11:26:41.182 +01:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5231/api/Projets/26894368-ba4f-47cd-97bf-09cdfe971739 - application/json 195
+2025-11-18 11:26:41.186 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:26:41.187 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:26:41.190 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.ProjetsController.Update (TecaserTrackr.Api)'
+2025-11-18 11:26:41.192 +01:00 [INF] Route matched with {action = "Update", controller = "Projets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, TecaserTrackr.Api.Controllers.UpdateProjetDto) on controller TecaserTrackr.Api.Controllers.ProjetsController (TecaserTrackr.Api).
+2025-11-18 11:26:41.197 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.ProjetsController.Update (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:26:41.202 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."CodeProjet", "p"."DateCreation", "p"."DateDebut", "p"."DateFin", "p"."Description", "p"."HeuresPrevues", "p"."Nom", "p"."Status", "p"."TauxHoraireProjet"
+FROM "Projets" AS "p"
+WHERE "p"."Id" = @__id_0
+LIMIT 1
+2025-11-18 11:26:41.211 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__dto_CodeProjet_0='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Projets" AS "p"
+    WHERE "p"."CodeProjet" = @__dto_CodeProjet_0)
+2025-11-18 11:26:41.225 +01:00 [INF] Executed DbCommand (3ms) [Parameters=[@p4='?' (DbType = Guid), @p0='?' (Size = 8), @p1='?' (DbType = Date), @p2='?' (DbType = Decimal), @p3='?' (DbType = Decimal)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Projets" SET "CodeProjet" = @p0, "DateFin" = @p1, "HeuresPrevues" = @p2, "TauxHoraireProjet" = @p3
+WHERE "Id" = @p4
+RETURNING 1;
+2025-11-18 11:26:41.235 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.ProjetsController.Update (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 34.9804ms.
+2025-11-18 11:26:41.238 +01:00 [INF] Executing OkObjectResult, writing value of type 'TecaserTrackr.Api.Controllers.ProjetDto'.
+2025-11-18 11:26:41.240 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.ProjetsController.Update (TecaserTrackr.Api) in 44.9343ms
+2025-11-18 11:26:41.245 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.ProjetsController.Update (TecaserTrackr.Api)'
+2025-11-18 11:26:41.248 +01:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5231/api/Projets/26894368-ba4f-47cd-97bf-09cdfe971739 - 200 null application/json; charset=utf-8 66.566ms
+2025-11-18 11:27:50.338 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Affectations/"projet/{projetId}"?page=1&size=50 - null null
+2025-11-18 11:27:50.407 +01:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-18 11:27:50.432 +01:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-11-18 11:27:50.437 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Affectations/"projet/{projetId}"?page=1&size=50 - 401 0 null 99.2945ms
+2025-11-18 11:28:12.212 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Affectations/"projet/{projetId}"?page=1&size=50 - null null
+2025-11-18 11:28:12.218 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.AffectationsController.GetByProjet (TecaserTrackr.Api)'
+2025-11-18 11:28:12.251 +01:00 [INF] Route matched with {action = "GetByProjet", controller = "Affectations"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetByProjet(System.Guid, Int32, Int32) on controller TecaserTrackr.Api.Controllers.AffectationsController (TecaserTrackr.Api).
+2025-11-18 11:28:12.263 +01:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-18 11:28:12.345 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.AffectationsController.GetByProjet (TecaserTrackr.Api) in 90.0231ms
+2025-11-18 11:28:12.348 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.AffectationsController.GetByProjet (TecaserTrackr.Api)'
+2025-11-18 11:28:12.351 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Affectations/"projet/{projetId}"?page=1&size=50 - 400 null application/problem+json; charset=utf-8 139.0617ms
+2025-11-18 11:29:51.129 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5231/api/Auth/login - application/json 77
+2025-11-18 11:29:51.138 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:29:51.159 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:29:51.163 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.AuthController.Login (TecaserTrackr.Api)'
+2025-11-18 11:29:51.181 +01:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TecaserTrackr.Api.Models.Auth.LoginModel) on controller TecaserTrackr.Api.Controllers.AuthController (TecaserTrackr.Api).
+2025-11-18 11:29:51.200 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.AuthController.Login (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:29:51.209 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 23)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-18 11:29:51.416 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedUserName_0='?' (Size = 23)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-11-18 11:29:51.427 +01:00 [INF] Executed DbCommand (4ms) [Parameters=[@p22='?' (DbType = Guid), @p0='?' (DbType = Int32), @p1='?' (Size = 36), @p23='?' (Size = 36), @p2='?' (DbType = DateTime), @p3='?' (Size = 23), @p4='?' (DbType = Boolean), @p5='?' (Size = 14), @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTime), @p8='?' (DbType = Boolean), @p9='?' (DbType = DateTimeOffset), @p10='?' (DbType = Boolean), @p11='?' (Size = 5), @p12='?' (Size = 23), @p13='?' (Size = 23), @p14='?' (Size = 84), @p15='?', @p16='?' (DbType = Boolean), @p17='?' (Size = 9), @p18='?' (Size = 32), @p19='?' (DbType = Decimal), @p20='?' (DbType = Boolean), @p21='?' (Size = 23)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "AspNetUsers" SET "AccessFailedCount" = @p0, "ConcurrencyStamp" = @p1, "DateCreation" = @p2, "Email" = @p3, "EmailConfirmed" = @p4, "Fonction" = @p5, "IsActive" = @p6, "LastPasswordResetRequest" = @p7, "LockoutEnabled" = @p8, "LockoutEnd" = @p9, "MustChangePassword" = @p10, "Nom" = @p11, "NormalizedEmail" = @p12, "NormalizedUserName" = @p13, "PasswordHash" = @p14, "PhoneNumber" = @p15, "PhoneNumberConfirmed" = @p16, "Prenom" = @p17, "SecurityStamp" = @p18, "TauxHorairePersonne" = @p19, "TwoFactorEnabled" = @p20, "UserName" = @p21
+WHERE "Id" = @p22 AND "ConcurrencyStamp" = @p23
+RETURNING 1;
+2025-11-18 11:29:51.438 +01:00 [WRN] Échec de connexion pour l'utilisateur admin@TecaserTrackr.com.
+2025-11-18 11:29:51.440 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.AuthController.Login (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.UnauthorizedObjectResult in 237.6704ms.
+2025-11-18 11:29:51.444 +01:00 [INF] Executing UnauthorizedObjectResult, writing value of type 'TecaserTrackr.Api.Models.ErrorResponse[]'.
+2025-11-18 11:29:51.448 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.AuthController.Login (TecaserTrackr.Api) in 261.6324ms
+2025-11-18 11:29:51.450 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.AuthController.Login (TecaserTrackr.Api)'
+2025-11-18 11:29:51.453 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5231/api/Auth/login - 401 null application/json; charset=utf-8 323.5882ms
+2025-11-18 11:32:26.526 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5231/api/Auth/forgot-password - application/json 40
+2025-11-18 11:32:26.555 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:32:26.556 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:32:26.561 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.AuthController.ForgotPassword (TecaserTrackr.Api)'
+2025-11-18 11:32:26.571 +01:00 [INF] Route matched with {action = "ForgotPassword", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ForgotPassword(TecaserTrackr.Api.Models.Auth.ForgotPasswordModel) on controller TecaserTrackr.Api.Controllers.AuthController (TecaserTrackr.Api).
+2025-11-18 11:32:26.582 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.AuthController.ForgotPassword (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:32:26.595 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 23)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-18 11:32:26.602 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedUserName_0='?' (Size = 23)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-11-18 11:32:26.610 +01:00 [INF] Executed DbCommand (2ms) [Parameters=[@p22='?' (DbType = Guid), @p0='?' (DbType = Int32), @p1='?' (Size = 36), @p23='?' (Size = 36), @p2='?' (DbType = DateTime), @p3='?' (Size = 23), @p4='?' (DbType = Boolean), @p5='?' (Size = 14), @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTime), @p8='?' (DbType = Boolean), @p9='?' (DbType = DateTimeOffset), @p10='?' (DbType = Boolean), @p11='?' (Size = 5), @p12='?' (Size = 23), @p13='?' (Size = 23), @p14='?' (Size = 84), @p15='?', @p16='?' (DbType = Boolean), @p17='?' (Size = 9), @p18='?' (Size = 32), @p19='?' (DbType = Decimal), @p20='?' (DbType = Boolean), @p21='?' (Size = 23)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "AspNetUsers" SET "AccessFailedCount" = @p0, "ConcurrencyStamp" = @p1, "DateCreation" = @p2, "Email" = @p3, "EmailConfirmed" = @p4, "Fonction" = @p5, "IsActive" = @p6, "LastPasswordResetRequest" = @p7, "LockoutEnabled" = @p8, "LockoutEnd" = @p9, "MustChangePassword" = @p10, "Nom" = @p11, "NormalizedEmail" = @p12, "NormalizedUserName" = @p13, "PasswordHash" = @p14, "PhoneNumber" = @p15, "PhoneNumberConfirmed" = @p16, "Prenom" = @p17, "SecurityStamp" = @p18, "TauxHorairePersonne" = @p19, "TwoFactorEnabled" = @p20, "UserName" = @p21
+WHERE "Id" = @p22 AND "ConcurrencyStamp" = @p23
+RETURNING 1;
+2025-11-18 11:32:27.409 +01:00 [ERR] Échec de l'envoi de l'email de réinitialisation à admin@TecaserTrackr.com.
+2025-11-18 11:32:27.414 +01:00 [ERR] Erreur lors de l'envoi de l'email de réinitialisation pour admin@TecaserTrackr.com.
+TecaserTrackr.Api.Services.Exceptions.EmailSendException: Échec de l'envoi de l'email de réinitialisation.
+   at TecaserTrackr.Api.Services.EmailService.SendPasswordResetEmail(String toEmail, String userName, String resetLink)
+   at TecaserTrackr.Api.Controllers.AuthController.ForgotPassword(ForgotPasswordModel model)
+2025-11-18 11:32:27.419 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.AuthController.ForgotPassword (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 834.7385ms.
+2025-11-18 11:32:27.423 +01:00 [INF] Executing ObjectResult, writing value of type 'TecaserTrackr.Api.Models.ErrorResponse[]'.
+2025-11-18 11:32:27.426 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.AuthController.ForgotPassword (TecaserTrackr.Api) in 851.5705ms
+2025-11-18 11:32:27.431 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.AuthController.ForgotPassword (TecaserTrackr.Api)'
+2025-11-18 11:32:27.434 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5231/api/Auth/forgot-password - 500 null application/json; charset=utf-8 907.7217ms
+2025-11-18 11:33:07.883 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5231/api/Auth/forgot-password - application/json 47
+2025-11-18 11:33:07.886 +01:00 [INF] CORS policy execution failed.
+2025-11-18 11:33:07.888 +01:00 [INF] Request origin http://localhost:5231 does not have permission to access the resource.
+2025-11-18 11:33:07.890 +01:00 [INF] Executing endpoint 'TecaserTrackr.Api.Controllers.AuthController.ForgotPassword (TecaserTrackr.Api)'
+2025-11-18 11:33:07.892 +01:00 [INF] Route matched with {action = "ForgotPassword", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ForgotPassword(TecaserTrackr.Api.Models.Auth.ForgotPasswordModel) on controller TecaserTrackr.Api.Controllers.AuthController (TecaserTrackr.Api).
+2025-11-18 11:33:07.909 +01:00 [INF] Executing action method TecaserTrackr.Api.Controllers.AuthController.ForgotPassword (TecaserTrackr.Api) - Validation state: "Valid"
+2025-11-18 11:33:07.912 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-18 11:33:07.919 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedUserName_0='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."DateCreation", "a"."Email", "a"."EmailConfirmed", "a"."Fonction", "a"."IsActive", "a"."LastPasswordResetRequest", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."MustChangePassword", "a"."Nom", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."Prenom", "a"."SecurityStamp", "a"."TauxHorairePersonne", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-11-18 11:33:07.930 +01:00 [INF] Executed DbCommand (5ms) [Parameters=[@p22='?' (DbType = Guid), @p0='?' (DbType = Int32), @p1='?' (Size = 36), @p23='?' (Size = 36), @p2='?' (DbType = DateTime), @p3='?' (Size = 30), @p4='?' (DbType = Boolean), @p5='?' (Size = 6), @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTime), @p8='?' (DbType = Boolean), @p9='?' (DbType = DateTimeOffset), @p10='?' (DbType = Boolean), @p11='?' (Size = 6), @p12='?' (Size = 30), @p13='?' (Size = 30), @p14='?' (Size = 84), @p15='?', @p16='?' (DbType = Boolean), @p17='?' (Size = 6), @p18='?' (Size = 32), @p19='?' (DbType = Decimal), @p20='?' (DbType = Boolean), @p21='?' (Size = 30)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "AspNetUsers" SET "AccessFailedCount" = @p0, "ConcurrencyStamp" = @p1, "DateCreation" = @p2, "Email" = @p3, "EmailConfirmed" = @p4, "Fonction" = @p5, "IsActive" = @p6, "LastPasswordResetRequest" = @p7, "LockoutEnabled" = @p8, "LockoutEnd" = @p9, "MustChangePassword" = @p10, "Nom" = @p11, "NormalizedEmail" = @p12, "NormalizedUserName" = @p13, "PasswordHash" = @p14, "PhoneNumber" = @p15, "PhoneNumberConfirmed" = @p16, "Prenom" = @p17, "SecurityStamp" = @p18, "TauxHorairePersonne" = @p19, "TwoFactorEnabled" = @p20, "UserName" = @p21
+WHERE "Id" = @p22 AND "ConcurrencyStamp" = @p23
+RETURNING 1;
+2025-11-18 11:33:08.311 +01:00 [ERR] Échec de l'envoi de l'email de réinitialisation à belassirifatimazahra@gmail.com.
+2025-11-18 11:33:08.321 +01:00 [ERR] Erreur lors de l'envoi de l'email de réinitialisation pour belassirifatimazahra@gmail.com.
+TecaserTrackr.Api.Services.Exceptions.EmailSendException: Échec de l'envoi de l'email de réinitialisation.
+   at TecaserTrackr.Api.Services.EmailService.SendPasswordResetEmail(String toEmail, String userName, String resetLink)
+   at TecaserTrackr.Api.Controllers.AuthController.ForgotPassword(ForgotPasswordModel model)
+2025-11-18 11:33:08.332 +01:00 [INF] Executed action method TecaserTrackr.Api.Controllers.AuthController.ForgotPassword (TecaserTrackr.Api), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 421.119ms.
+2025-11-18 11:33:08.341 +01:00 [INF] Executing ObjectResult, writing value of type 'TecaserTrackr.Api.Models.ErrorResponse[]'.
+2025-11-18 11:33:08.348 +01:00 [INF] Executed action TecaserTrackr.Api.Controllers.AuthController.ForgotPassword (TecaserTrackr.Api) in 452.3451ms
+2025-11-18 11:33:08.354 +01:00 [INF] Executed endpoint 'TecaserTrackr.Api.Controllers.AuthController.ForgotPassword (TecaserTrackr.Api)'
+2025-11-18 11:33:08.359 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5231/api/Auth/forgot-password - 500 null application/json; charset=utf-8 475.8308ms
+2025-11-18 12:15:09.020 +01:00 [INF] Application is shutting down...

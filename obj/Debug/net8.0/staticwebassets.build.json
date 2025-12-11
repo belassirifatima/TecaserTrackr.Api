@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "hYj0RnMgelXeDfdiMcWsCVbeou86X5eCXEqdH30/8T4=",
+  "Source": "TecaserTrackr.Api",
+  "BasePath": "_content/TecaserTrackr.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "TecaserTrackr.Api\\wwwroot",
+      "Source": "TecaserTrackr.Api",
+      "ContentRoot": "C:\\Users\\npp\\Desktop\\tp\\project\\TecaserTrackr.Api\\wwwroot\\",
+      "BasePath": "_content/TecaserTrackr.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\npp\\Desktop\\tp\\project\\TecaserTrackr.Api\\wwwroot\\email-templates\\welcome.html",
+      "SourceId": "TecaserTrackr.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\npp\\Desktop\\tp\\project\\TecaserTrackr.Api\\wwwroot\\",
+      "BasePath": "_content/TecaserTrackr.Api",
+      "RelativePath": "email-templates/welcome.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\email-templates\\welcome.html"
+    }
+  ]
+}

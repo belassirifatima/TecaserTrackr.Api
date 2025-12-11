@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\npp\\Desktop\\tp\\project\\TecaserTrackr.Api\\wwwroot\\email-templates\\welcome.html",
+      "PackagePath": "staticwebassets\\email-templates\\welcome.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.TecaserTrackr.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.TecaserTrackr.Api.props",
+      "PackagePath": "build\\TecaserTrackr.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.TecaserTrackr.Api.props",
+      "PackagePath": "buildMultiTargeting\\TecaserTrackr.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.TecaserTrackr.Api.props",
+      "PackagePath": "buildTransitive\\TecaserTrackr.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
